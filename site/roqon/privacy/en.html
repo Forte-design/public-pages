@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roqon Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; --line: #d2d2d7; }
+@media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #161617; --line: #424245; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+nav { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); margin-bottom: 40px; }
+nav a { color: inherit; }
+h1 { font-size: 28px; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 40px 0 8px; }
+p, li { margin: 0 0 8px; }
+ul { padding-left: 1.2em; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 16px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); }
+th { font-weight: 600; }
+.date { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+footer a { color: inherit; }
+a { color: #0066cc; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../support/en.html">Roqon Support</a><a href="ja.html" lang="ja">日本語</a></nav>
+<h1>Roqon Privacy Policy</h1>
+<p class="date">Effective December 18, 2026</p>
+
+<p>This policy explains how Forte, Inc. ("we") handles information in Roqon, our meeting recording and transcription service for Mac, iPhone and the web (the "Service").</p>
+
+<h2>1. Information we collect</h2>
+<table>
+<tr><th>Information</th><th>When</th><th>Why</th></tr>
+<tr><td>Email address, name (when you sign in with Google), user ID</td><td>When you sign in (Apple or Google)</td><td>To identify you, manage your account and send notices</td></tr>
+<tr><td>Recorded audio</td><td>When a recording is saved to our servers</td><td>Playback on Mac, iPhone and the web, share links, storage</td></tr>
+<tr><td>Transcripts, speaker names, notes, highlights, glossary</td><td>When syncing</td><td>Viewing and editing on Mac, iPhone and the web, search, sharing, sending</td></tr>
+<tr><td>Copies of calendar events (title, time, attendee names)</td><td>When you allow calendar access and a recording is linked to an event</td><td>Meeting titles and speaker name suggestions</td></tr>
+<tr><td>Subscription status (plan, expiry, transaction ID)</td><td>When you buy or renew Pro (sent by Apple)</td><td>To unlock Pro</td></tr>
+<tr><td>Slack and Notion connection data (access tokens, destinations)</td><td>When you connect them</td><td>To send to the destinations you choose</td></tr>
+<tr><td>Summaries (key points, decisions, action items)</td><td>When a summary is made</td><td>Showing it on Mac, iPhone and the web</td></tr>
+<tr><td>Your consent to sending for summaries (the version of the text you agreed to, the date and time, the kind of device) and its withdrawal</td><td>When you agree or withdraw</td><td>Keeping a record of consent and preventing sending without it</td></tr>
+<tr><td>Whether to summarize automatically (Pro)</td><td>When you change the setting</td><td>Running or stopping Pro's automatic summaries</td></tr>
+<tr><td>Ad view records (transaction ID, ad unit, time)</td><td>When you watch an ad before a summary on the free plan on iPhone (sent by Google)</td><td>To check how many summaries you can make, and to prevent abuse</td></tr>
+<tr><td>Share link settings (expiry, password on/off) and view counts</td><td>When you create a share link</td><td>To provide and stop share links</td></tr>
+<tr><td>Support messages</td><td>When you contact us</td><td>To reply</td></tr>
+</table>
+<p>We do not build any analytics or crash reporting service into the Service. We do not use your recordings, text or events for advertising, and we do not give them to Google or any other ad company. The ads on the free plan on iPhone are served by Google, and Google collects the information it needs for them (section 4).</p>
+
+<h2>2. Information that stays on your device</h2>
+<ul>
+<li>Voice features. To separate speakers and suggest names, numeric features of voices are computed on your device. If you use voice memory (Pro) and agree, features of the people you have named are stored encrypted on that device only. They are never sent to our servers. In some countries and regions, only your own voice is remembered</li>
+<li>Which app is using the microphone (Mac). Used to decide whether to start recording</li>
+<li>MCP (Mac, Pro). Only when you turn it on, AI apps you installed on that Mac can read your meeting list and transcripts. Nothing is sent to us</li>
+</ul>
+
+<h2>3. Summaries and AI training</h2>
+<p>Neither we nor our service providers use your recordings or text to train AI.</p>
+<p>To make a summary, our servers send the following to Claude, an AI by Anthropic, PBC (US).</p>
+<ul>
+<li>What is sent: the transcript (the text, time and speaker of each line), speaker names, the meeting's title, date, length and language, and your glossary. Audio and account information such as your email address are not sent</li>
+<li>When: on the free plan, only when you press Summarize. On Pro, automatically when a transcript is ready</li>
+<li>Consent: before anything is sent for the first time, we show what is sent and to whom and ask for your consent. Without it, our server makes no summary and sends nothing (Pro's automatic summaries included). You can withdraw it at any time with "Send to Anthropic" in Settings on Mac and iPhone and in Account on the web, and stop Pro's automatic summaries with "Summarize automatically"</li>
+<li>At Anthropic: under its contract with us, Anthropic does not use what we send or the summaries it makes to train AI. It deletes them within 30 days of receipt. Content flagged as a possible violation of Anthropic's usage policy may be kept for up to 2 years. Data is stored in the US and may be processed on servers in the US, Europe, Asia and Australia</li>
+<li>On our servers: the material prepared for sending is deleted once the summary is made (within 1 day at most). The summary is kept with the meeting</li>
+</ul>
+<p>Summaries are made by AI and can be wrong. For important decisions, check the transcript and the recording.</p>
+
+<h2>4. Ads</h2>
+<p>On the free plan, an ad may be shown before a summary is made. Pro shows no ads, and nothing for ads runs.</p>
+<table>
+<tr><th>Device</th><th>Ads</th><th>What Google collects</th></tr>
+<tr><td>iPhone</td><td>Video ads from Google AdMob. The first time an ad is needed, you are asked for consent (EEA, UK and Switzerland) and whether to allow tracking</td><td>Advertising identifiers (the IDFA only if you allow tracking), IP address and the approximate location derived from it, device and OS information, ads shown and your interactions with them, crash and performance data</td></tr>
+<tr><td>Web</td><td>No outside ads. Google's ad script is not loaded</td><td>None</td></tr>
+<tr><td>Mac</td><td>No outside ads. Only our own notices about Pro and our other apps</td><td>None</td></tr>
+</table>
+<p>Google uses this information to serve ads, measure them and prevent fraud, and, under its own policies, may use it for ads personalized to you. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. To confirm that an ad was watched, we give Google only a one-time number for each summary, and Google sends us the transaction ID, ad unit and time.</p>
+<p>Your choices: on iPhone, go to Settings &gt; Privacy &amp; Security &gt; Tracking to stop apps from using the advertising identifier. You can turn off personalized ads in <a href="https://adssettings.google.com/">Google's Ad Settings</a>. In the EEA, UK and Switzerland, you choose on the consent screen, and can choose again in "Privacy Choices" in Settings on iPhone. To use summaries without ads, upgrade to Pro.</p>
+
+<h2>5. What you send out yourself</h2>
+<ul>
+<li>AI buttons, copy, share and export: the transcript is put on the clipboard or in a file and the app or service you chose is opened. What you paste and send is handled under that provider's terms and privacy policy</li>
+<li>Share links: anyone with the link can read the transcript and play the audio without signing in. You can turn a link off at any time</li>
+<li>Slack and Notion: sent to the destinations you connected and chose</li>
+</ul>
+
+<h2>6. Service providers and where data is kept</h2>
+<table>
+<tr><th>Provider</th><th>Country</th><th>What</th></tr>
+<tr><td>Supabase, Inc. (database, sign-in, storage)</td><td>US company; data stored on servers in Japan (Tokyo)</td><td>The information in section 1, including subscription status</td></tr>
+<tr><td>Anthropic, PBC (summaries)</td><td>US; processing may also take place in Europe, Asia and Australia</td><td>The information for summaries in section 3</td></tr>
+<tr><td>Cloudflare, Inc. (web hosting)</td><td>US. Served from data centers worldwide</td><td>Serving the web app and shared pages</td></tr>
+<tr><td>Apple Inc.</td><td>US</td><td>Sign in with Apple, App Store payments</td></tr>
+<tr><td>Google LLC</td><td>US</td><td>Sign in with Google, confirming that an ad was watched</td></tr>
+<tr><td>Model hosts (Apple, Hugging Face, Inc., etc.)</td><td>US and others</td><td>IP address and other connection data when transcription models are downloaded</td></tr>
+</table>
+<p>When we transfer personal information to providers outside Japan, we follow Japan's Act on the Protection of Personal Information and, where it applies, the GDPR and similar laws.</p>
+
+<h2>7. Sharing with third parties</h2>
+<p>We do not provide personal information to third parties except with your consent or as permitted by law. What you send under section 5 is sent at your direction. The information Google collects for ads under section 4 is handled under Google's own policies.</p>
+
+<h2>8. Other people in your recordings</h2>
+<p>Recordings contain other participants' voices, words and names. We handle them only to provide the Service to you. Tell participants before you record; some countries and regions require everyone's consent by law.</p>
+
+<h2>9. Retention and deletion</h2>
+<ul>
+<li>Audio on our servers: 30 days on the free plan, no limit on Pro (you can shorten it in Settings). Transcripts are kept until you delete them</li>
+<li>Deleting a meeting: it stays in Trash for 7 days, then is deleted, along with its summary. You can also delete just the audio</li>
+<li>Ad view records: deleted after 90 days</li>
+<li>Deleting your account: from Settings in the app. Server data is deleted within 30 days and from backups within 90 days</li>
+<li>Signing out: meetings, audio and remembered voices on that device are deleted. Meetings and audio on our servers come back when you sign in again; remembered voices do not</li>
+</ul>
+
+<h2>10. Security</h2>
+<p>Data is encrypted in transit and at rest on our servers. Audio and text can be read only by you and the people you share them with. Access by our staff is limited and logged.</p>
+
+<h2>11. Cookies and data sent to others on the web</h2>
+<p>The web app uses cookies to keep you signed in, to remember your language, and to keep a password-protected share link open. It uses no analytics or advertising cookies and loads no scripts that send information to other companies.</p>
+
+<h2>12. Your rights</h2>
+<p>To access, correct, stop using or delete your personal information, contact us below. We will verify your identity first. Requests under the laws of your region, such as the GDPR in the EU and UK, are handled through the same contact.</p>
+
+<h2>13. Children</h2>
+<p>The Service is for people 16 and older and is not directed to children. If we learn we hold information from someone under 16, we delete it.</p>
+
+<h2>14. Changes</h2>
+<p>We will announce changes to this policy on this page and in the Service.</p>
+
+<h2>15. Contact</h2>
+<p>Forte, Inc. (Representative Director: Hajime Hirono)<br>Hamamatsucho Diamond Building 2F, 2-2-15 Hamamatsucho, Minato-ku, Tokyo 105-0013, Japan<br><a href="mailto:hirono@forte.inc">hirono@forte.inc</a></p>
+
+<footer><a href="../terms/en.html">Terms of Use</a>&emsp;© 2026 Forte, Inc.</footer>
+</main>
+</body>
+</html>
