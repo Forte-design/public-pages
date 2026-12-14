@@ -15,7 +15,7 @@ Forte の公開静的ページ（プライバシーポリシー・利用規約�
 | `site/sleep-log/privacy-policy.html` | `https://static.forte.inc/sleep-log/privacy-policy.html` |
 | `site/blur/privacy-policy.html` | `https://static.forte.inc/blur/privacy-policy.html` |
 | `site/imagepdf/privacy-policy.html` | `https://static.forte.inc/imagepdf/privacy-policy.html` |
-| `site/soundboard/privacy-policy.html` | `https://static.forte.inc/soundboard/privacy-policy.html`（効果音ポン。terms/support/index も同じ階層） |
+| `site/soundboard/privacy-policy.html` | `https://static.forte.inc/soundboard/privacy-policy.html`（効果音。terms/support/index も同じ階層） |
 | `site/privacy-policy.html` | `https://static.forte.inc/privacy-policy.html`（汎用・後方互換） |
 
 英語版は `*.en.html`。
