@@ -28,7 +28,7 @@ a { color: #0066cc; }
 <main>
 <nav><a href="../support/en.html">Roqon Support</a><a href="ja.html" lang="ja">日本語</a></nav>
 <h1>Roqon Privacy Policy</h1>
-<p class="date">Effective December 18, 2026. Updated December 25, 2026</p>
+<p class="date">Effective December 18, 2026. Updated December 29, 2026</p>
 
 <p>This policy explains how Forte, Inc. ("we") handles information in Roqon, our meeting recording and transcription service for Mac, iPhone and the web (the "Service").</p>
 
@@ -46,6 +46,7 @@ a { color: #0066cc; }
 <tr><td>Ad view records (transaction ID, ad unit, time)</td><td>When you watch an ad before a summary on the free plan on iPhone (sent by Google)</td><td>To check how many summaries you can make, and to prevent abuse</td></tr>
 <tr><td>Share link settings (expiry, password on/off) and view counts</td><td>When you create a share link</td><td>To provide and stop share links</td></tr>
 <tr><td>Support messages</td><td>When you contact us</td><td>To reply</td></tr>
+<tr><td>Feedback and bug reports (type, message, attached photos, email address) and, if you choose to attach it, diagnostic information (app and OS versions, device model, language, and a log of when the latest recording started, was interrupted and so on; no audio or names)</td><td>When you send feedback from the app</td><td>To investigate and fix problems, and to reply</td></tr>
 </table>
 <p>We do not build any analytics or crash reporting service into the Service. We do not use your recordings, text or events for advertising, and we do not give them to Google or any other ad company. The ads on the free plan on iPhone are served by Google, and Google collects the information it needs for them (section 4).</p>
 
@@ -56,7 +57,6 @@ a { color: #0066cc; }
 <li>Times and attendee names of calendar events. They are used to decide whether to start recording, to notify you before an event, and to suggest speaker names. Names you give to speakers are synced as described in section 1</li>
 <li>Voice features. To separate speakers and suggest names, numeric features of voices are computed on your device. If you use voice memory (Pro) and agree, features of the people you have named are stored encrypted on that device only. They are never sent to our servers. In some countries and regions, only your own voice is remembered</li>
 <li>Which app is using the microphone (Mac). Used to decide whether to start recording</li>
-<li>MCP (Mac, Pro). Only when you turn it on, AI apps you installed on that Mac can read your meeting list and transcripts. Nothing is sent to us</li>
 </ul>
 
 <h2>3. Summaries and AI training</h2>
@@ -64,7 +64,7 @@ a { color: #0066cc; }
 <p>To make a summary, our servers send the following to Claude, an AI by Anthropic, PBC (US).</p>
 <ul>
 <li>What is sent: the transcript (the text, time and speaker of each line), speaker names, the meeting's title, date, length and language, and your glossary. Audio and account information such as your email address are not sent</li>
-<li>When: on the free plan, only when you press Summarize. On Pro, automatically when a transcript is ready</li>
+<li>When: on the free plan, only when you press Summarize This Recording. On Pro, automatically when a transcript is ready</li>
 <li>Consent: before anything is sent for the first time, we show what is sent and to whom and ask for your consent. Without it, our server makes no summary and sends nothing (Pro's automatic summaries included). You can withdraw it at any time with "Send to Anthropic" in Settings on Mac and iPhone and in Account on the web, and stop Pro's automatic summaries with "Summarize automatically"</li>
 <li>At Anthropic: under its contract with us, Anthropic does not use what we send or the summaries it makes to train AI. It deletes them within 30 days of receipt. Content flagged as a possible violation of Anthropic's usage policy may be kept for up to 2 years. Data is stored in the US and may be processed on servers in the US, Europe, Asia and Australia</li>
 <li>On our servers: the material prepared for sending is deleted once the summary is made (within 1 day at most). The summary is kept with the meeting</li>
@@ -85,6 +85,7 @@ a { color: #0066cc; }
 <h2>5. What you send out yourself</h2>
 <ul>
 <li>AI buttons, copy, share and export: the transcript is put on the clipboard or in a file and the app or service you chose is opened. What you paste and send is handled under that provider's terms and privacy policy</li>
+<li>Connecting AI apps (MCP; Mac, Pro): only when you turn it on, AI apps you installed on that Mac can read your meeting list, transcripts and summaries. What they read may be sent to the provider of that AI app and is handled under its terms and privacy policy. If you separately allow it, summaries written by the AI app can be saved to the meetings on that Mac. Nothing is sent to us</li>
 <li>Share links: anyone with the link can read the transcript without signing in. You can turn a link off at any time</li>
 <li>Slack and Notion: sent to the destinations you connected and chose</li>
 </ul>
@@ -94,7 +95,8 @@ a { color: #0066cc; }
 <tr><th>Provider</th><th>Country</th><th>What</th></tr>
 <tr><td>Supabase, Inc. (database, sign-in, storage)</td><td>US company; data stored on servers in Japan (Tokyo)</td><td>The information in section 1, including subscription status</td></tr>
 <tr><td>Anthropic, PBC (summaries)</td><td>US; processing may also take place in Europe, Asia and Australia</td><td>The information for summaries in section 3</td></tr>
-<tr><td>Cloudflare, Inc. (web hosting)</td><td>US. Served from data centers worldwide</td><td>Serving the web app and shared pages</td></tr>
+<tr><td>Cloudflare, Inc. (web hosting, receiving feedback)</td><td>US. Served from data centers worldwide</td><td>Serving the web app and shared pages; feedback messages and photos</td></tr>
+<tr><td>Slack Technologies, LLC (reviewing feedback)</td><td>US</td><td>Feedback messages and links to photos</td></tr>
 <tr><td>Apple Inc.</td><td>US</td><td>Sign in with Apple, App Store payments</td></tr>
 <tr><td>Google LLC</td><td>US</td><td>Sign in with Google, confirming that an ad was watched</td></tr>
 <tr><td>Model hosts (Apple, Hugging Face, Inc., etc.)</td><td>US and others</td><td>IP address and other connection data when transcription models are downloaded</td></tr>
@@ -110,8 +112,9 @@ a { color: #0066cc; }
 <h2>9. Retention and deletion</h2>
 <ul>
 <li>Transcripts: kept until you delete them</li>
-<li>Deleting a meeting: it stays in Trash for 7 days, then is deleted, along with its summary. Its audio, and its title kept in iCloud for the notification, are deleted from the device and iCloud right away</li>
+<li>Deleting a meeting: it disappears from the app right away and is deleted from our server after 7 days, along with its summary. Its audio, and its title kept in iCloud for the notification, are deleted from the device and iCloud right away</li>
 <li>Ad view records: deleted after 90 days</li>
+<li>Photos attached to feedback: deleted after 90 days</li>
 <li>Deleting your account: from Settings in the app or on the web. Server data is deleted within 30 days and from backups within 90 days. Audio and titles in iCloud are deleted when you delete the account in the app. If you delete it on the web, or iCloud is unavailable, they stay in your iCloud</li>
 <li>Signing out: meetings, audio and remembered voices on that device are deleted. Meetings on our servers come back when you sign in again, and audio comes back from iCloud; remembered voices do not</li>
 </ul>
